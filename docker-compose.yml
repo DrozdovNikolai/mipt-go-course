@@ -1,0 +1,3 @@
+name: mipt-go-hw11
+include:
+  - hw-11/docker-compose.yml
